@@ -9,10 +9,10 @@ from telethon.errors import FloodWaitError
 
 load_dotenv()
 
-API_ID = int(os.environ["API_ID"])
-API_HASH = os.environ["API_HASH"]
-BOT_USERNAME = os.environ["BOT_USERNAME"]
-SESSION_STRING = os.environ["SESSION_STRING"]
+API_ID = 32408419
+API_HASH = "fd9a7bb76a3c5c36a55618aeb9a1acc7"
+BOT_USERNAME = "TrueCalleRobot"
+SESSION_STRING = "1BVtsOIUBu1BW_ux2xTvdamUPRDNmr7j-e_eed5ppfJVZlcvcec2xnd5t0pjMskfdtEB18V5RQen92hO9q0i_QeM31fkGQXCUaQ09t-Cl1dDYaD4bFtRAtImV9zDCeuGq8GyuN_qS-ZPnp69OttR9t8mvvsIe2gwPKQU98bvF90Vhl_3obFf2w6YOAwGdwNkzh8EgErX3KPz0sBdoWeYQ9xomD7ff_Cf0Kt42GzmXK_h7fdFhgEtxgrGbRS-aE1qoG8PdXhXbB6ohysBC2Gq0QsKCDq5JOsyTnvNVlqs6A3eyImJYHSqcMXgLGC1P3dhQw21La54tvON2BPq5_zI9_urxOXMAiEo="
 REPLY_TIMEOUT = float(os.getenv("REPLY_TIMEOUT", "20"))
 
 app = FastAPI(title="Telegram Number API")
